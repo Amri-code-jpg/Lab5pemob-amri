@@ -1,0 +1,4 @@
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      337     267     337       2940  cons1     197609 09:48:59 /usr/bin/PS
+      267       1     267       5612  cons1     197609 09:42:55 /usr/bin/bash
+      222       1     222      11672  cons0     197609 09:40:31 /usr/bin/bash
